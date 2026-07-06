@@ -26,5 +26,5 @@ Antes de começar, você vai precisar ter o **Python 3** instalado em sua máqui
 
 ### 1. Clonar o Repositório
 ```bash
-git clone [https://github.com/seu-usuario/nome-do-seu-repositorio.git](https://github.com/seu-usuario/nome-do-seu-repositorio.git)
+git clone [https://github.com/mesql1/nome-do-seu-repositorio.git](https://github.com/seu-usuario/nome-do-seu-repositorio.git)
 cd nome-do-seu-repositorio
