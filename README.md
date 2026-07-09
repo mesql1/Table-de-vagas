@@ -28,3 +28,34 @@ Antes de começar, você vai precisar ter o **Python 3** instalado em sua máqui
 ```bash
 git clone [https://github.com/seu-usuario/nome-do-seu-repositorio.git](https://github.com/seu-usuario/nome-do-seu-repositorio.git)
 cd nome-do-seu-repositorio
+```
+
+### 2. Instalar as Dependências
+
+```bash
+pip install openpyxl pandas requests python-dotenv
+```
+
+### 3. Configurar as variáveis de ambiente
+
+Crie um arquivo .env na raiz do projeto e adicione as suas chaves obtidas na API.
+
+```bash
+APP_KEY = 'SUA_APP_KEY'
+APP_ID = 'SUA_APP_ID'
+```
+
+### 4. Rodar o Arquivo
+
+Execute o arquivo geral para iniciar a coleta e gerar os relatórios.
+
+```bash
+py arquivo.py
+```
+
+Após o término de coleta de dados, serão gerados dois arquivos no seu repo local:
+
+* `dados.json`: Histórico bruto contendo todas as vagas em formato JSON.
+* `dados.xlsx`: Planilha final com relatório de todas as vagas contendo Vaga, Empresa, Descrição e URL.
+
+# [Desenvolvido por Luiz Mesquita]
