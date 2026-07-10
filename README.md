@@ -26,9 +26,8 @@ Antes de começar, você vai precisar ter o **Python 3** instalado em sua máqui
 
 ### 1. Clonar o Repositório
 ```bash
-<<<<<<< HEAD
-git clone [https://github.com/seu-usuario/nome-do-seu-repositorio.git](https://github.com/seu-usuario/nome-do-seu-repositorio.git)
-cd nome-do-seu-repositorio
+git clone [https://github.com/mesql1/Table-de-vagas.git](https://github.com/mesql1/Table-de-vagas.git)
+cd Table-de-vagas
 ```
 
 ### 2. Instalar as Dependências
@@ -60,7 +59,3 @@ Após o término de coleta de dados, serão gerados dois arquivos no seu repo lo
 * `dados.xlsx`: Planilha final com relatório de todas as vagas contendo Vaga, Empresa, Descrição e URL.
 
 # [Desenvolvido por Luiz Mesquita]
-=======
-git clone [https://github.com/mesql1/Table-de-vagas.git](https://github.com/mesql1/Table-de-vagas.git)
-cd Table-de-vagas
->>>>>>> f555639335009671e6b148ca50b75a3dad6d4e69
